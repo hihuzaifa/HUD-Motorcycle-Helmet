@@ -65,8 +65,10 @@ BLE 3-byte packet  ────────────────────�
 ├── README.md
 └── Technical/
     ├── block_diagram.png     # System block diagram (Figure 1)
-    ├── 1_schem.pdf           # Circuit schematic (Figure 2)
-    ├── 1_bb.pdf              # Breadboard layout (Figure 3)
+    ├── 1_schem.pdf           # Circuit schematic — vector source (Figure 2)
+    ├── 1_schem-1.png         # Circuit schematic — 300 DPI render (Figure 2)
+    ├── 1_bb.pdf              # Breadboard layout — vector source (Figure 3)
+    ├── 1_bb-1.png            # Breadboard layout — 300 DPI render (Figure 3)
     ├── Optical Assembly.png  # Optical light-path diagram (Figure 4)
     └── flowchart1.0.png      # Software pipeline flowchart (Figure 5)
 ```
@@ -75,11 +77,11 @@ BLE 3-byte packet  ────────────────────�
 
 ### Circuit Schematic
 
-![Schematic](Technical/1_schem.pdf)
+![Schematic](Technical/1_schem-1.png)
 
 ### Breadboard Layout
 
-![Breadboard](Technical/1_bb.pdf)
+![Breadboard](Technical/1_bb-1.png)
 
 ### Optical Assembly
 
